@@ -38,7 +38,7 @@ df = pd.DataFrame(data)
 X = df.drop('Outcome', axis=1)
 y = df['Outcome']
 
-# We use 'entropy'to ensure it picks the most "decisive" feature first
+# We use entropy to ensure it picks the most decisive feature first
 clf = DecisionTreeClassifier(criterion='entropy').fit(X, y)
 
 # Interactive Input with Early Exit Logic
